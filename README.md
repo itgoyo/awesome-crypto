@@ -570,6 +570,7 @@
 - [Croco Finance](https://croco.finance) - 无常损失计算器
 - [Honeypot Detector for BSC](https://www.honeypot.is) - BSC土狗检测工具
 - [TrueHold Calculators](https://www.truehold.xyz/calculators) - 无常损失、交易收益与平均成本、投资组合再平衡计算器，免注册
+- [irs-1099da-8949-crypto-basis-cli](https://github.com/hanzili/irs-1099da-8949-crypto-basis-cli) - 2025/2026 美国 IRS Form 1099-DA 与 Form 8949 加密资产成本基础命令行工具，支持 Rev. Proc. 2024-28 逐钱包/全局 FIFO/HIFO/LIFO 六向税负对比、自转账排除、Boxes G–L 零成本陷阱排查与 TXF 导出（Node.js 零依赖，MIT 开源）
 
 ### 巨鲸追踪
 - [Prysm](https://www.prysm.xyz/) - 钱包地址盈利和操作监控
