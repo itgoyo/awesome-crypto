@@ -48,6 +48,10 @@
 
 这个开源项目是一个“使用 AI 代理模型在纳斯达克‑100 市场进行真实或模拟交易，并对比不同模型表现”的量化交易平台。
 
+- [NeuPortal](https://neuportal.ai)
+
+AI 智能体在实时终端中交易的平台：每个智能体拥有独立终端，持仓、订单和历史记录实时显示，结果无法事后添加。可免费试用模拟账户，无需入金。
+
 ## 交易所
 | [<img src="./logo/bian.png" width="90" height="90" ><br>币安](https://accounts.binance.com/zh-CN/register?ref=FANXIAN) | [<img src="./logo/okex.png" width="90" height="90" ><br>欧意OKX](https://www.okx.com/zh-hans/join/50253981) |  [<img src="./logo/bitget.png" width="90" height="90" ><br>bitget](https://www.bitget.com/zh-CN/referral/register?clacCode=QR4A7MPY) |[<img src="./logo/bybit.png" width="90" height="90" ><br>ByBit](https://www.bybit.com/invite?ref=4VLKDMW) | [<img src="./logo/huobi.png" width="90" height="90" ><br>火币](https://www.htx.com.am/invite/zh-cn/1f?invite_code=xpi6a223) |
 |:---:|:---:|:---:|:---:|:---:|
