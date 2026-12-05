@@ -433,6 +433,7 @@
 - [1inch](https://1inch.io) - 知名多链交易聚合平台
 - [Zapper](https://zapper.fi) - 聚合交易所和DeFi投资组合
 - [Dex.Guru](https://dex.guru) - DEX行情K线与交易平台
+- [Arb-Inc All-in-Dex](https://arbitrage-inc.exchange/) - 开源非托管BSC链DEX聚合器，集成KyberSwap兑换、限价单及Mayan跨链桥
 
 ### 跨链工具
 - [Base多链跨链桥](https://app.squidrouter.com/) - Base多链跨链桥
