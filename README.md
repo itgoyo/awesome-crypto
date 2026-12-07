@@ -342,6 +342,7 @@
 - [Misttrack](https://misttrack.io/aml_risks/) - 余弦大佬推出的在线查黑U工具，如果不信任对方，可以先用这个网站查询对方钱包地址
 - [智能合约审计流程](https://updraft.cyfrin.io) - 合约审计全流程、工具、方法、报告、最佳实践
 - [VaultVision](https://vaultvision.tech/vaults/scanner) - 免费只读的 Hyperliquid 金库扫描器，对比 TVL、风险、回撤、存款状态和入场质量；用于研究和手动跟踪，不自动执行交易
+- [AutoCat](https://autocatsol.com/) - 免费的 Solana 链上数据分析台：3 秒 rug 检查、首槽捆绑钱包透视（按资金来源分组）、狙击者与 Dev 弃盘追踪、巨鲸集群气泡图，171 个浏览器工具，无需注册
 
 
 
