@@ -386,6 +386,7 @@
 - [PooCoin](https://poocoin.app) - BSC链新币价格K线收录工具
 - [TradingView](https://www.tradingview.com) - 专业投资者行情查看和画线网站
 - [DEXTools](https://www.dextools.io/app) - 土狗币价浏览器，合约地址查询价格
+- [DexPaprika](https://dexpaprika.com/) - 30多条链的DEX币价、流动性池和K线数据，可按合约地址查询，提供免费API、SSE价格推送和MCP服务器
 
 ### DEX交易所
 - [GMGN](https://t.me/GMGN_sol_bot?start=i_732gCUit) - 链上交易和数据分析工具
@@ -507,6 +508,7 @@
 - [CoinMarketBook](https://coinmarketbook.cc) - 市场深度检查
 - [CoinMarketCap](https://coinmarketcap.com) - 大量项目详细信息查询，知名网站
 - [LPSignal](https://lpsignal.app) - 集中流动性LP池按净APR（手续费减无常损失）排名，按价格区间回测，附开仓信号与公开战绩
+- [CoinPaprika](https://coinpaprika.com/) - 12,000多个币种的行情、交易所和历史K线数据，提供免费API、SDK和MCP服务器
 
 ### 链上数据
 - [Rdata](https://rdata.app) - 免费链上数据查询
