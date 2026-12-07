@@ -473,6 +473,7 @@
 - [Openleverage](https://eth.openleverage.finance/app/referral/3868cf85) - 无许可保证金借贷交易协议
 - [dYdX](https://trade.dydx.exchange/portfolio/overview) - 去中心化合约交易平台
 - [Melbo](https://melbo.io/) - 现实世界事件的预测市场应用，基于 Polygon
+- [PerpGuard](https://perpguard.com/binance-liquidation-calculator) - 币安U本位合约强平价格计算器，按币安维持保证金阶梯计算（免费）；Telegram 机器人可在接近强平时提醒
 
 ### 量化交易
 - [TVCbot](https://www.tvcbot.com/aff.php?aff=285) - 简单易用的量化机器人平台
