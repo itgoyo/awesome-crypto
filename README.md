@@ -316,7 +316,7 @@
 - [孙哥一直在买以太，为什么 $ETH 就是不涨呢？](https://x.com/ai_9684xtpa/status/1804343749927145537)
 
 ### 虚拟加密货币数据分析工具
-- [AssetFeed MCP](https://assetfeed.com/mcp?utm_source=itgoyo-awesome-crypto&utm_medium=listing) - 远程 MCP 服务，可在 Claude、ChatGPT、Cursor 中查询加密货币、股票等资产的提及次数、情绪、帖子链接和提取出的事件（如上币、诉讼）；免费账号每月 100 积分  
+- [AssetFeed MCP](https://assetfeed.com/mcp?utm_source=itgoyo-awesome-crypto&utm_medium=listing) - 远程 MCP 服务，提供只读工具，可查询加密货币、股票等资产在所追踪来源中的提及次数、情绪、帖子链接，以及提取出的事件（如上币、诉讼）。免费账号每月可获 100 积分。  
 - [非小号](https://www.feixiaohao.co/) - 国内行情工具，覆盖币种信息、交易所动态  
 - [金十数据](https://www.jin10.com/) - 金十数据致力于成为国内专业的财经新闻软件和交易工具  
 - [金色财经](https://www.jinse.cn) - 客观、公正、全面的资讯平台，紧盯互联网技术落地应用、突发事件、热门话题、政策跟进等  
