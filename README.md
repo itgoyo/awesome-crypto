@@ -832,6 +832,7 @@
 - [Depay虚拟Card](https://depay.depay.one/web-app/register-h5?invitCode=354604&lang=zh-cn) - 可充值消费USDT的虚拟卡
 - [OneKey Card](https://card.onekey.so/?i=EZAMM3) - OneKey虚拟VISA卡，可充值消费USDT
 - [Bybit Card](https://www.bybit.com/zh-MY/cards/) - Bybit虚拟卡，可充值消费USDT，推荐消费返现
+- [IMBA Wallet](https://imbawallet.com/) - 多链加密钱包（USDT/TON/BTC）与即时虚拟 Visa/Mastercard U卡，支持 Apple Pay / Google Pay、全球旅行 eSIM、数字礼品卡，以及 Telegram 小程序（@imbawallet_bot）和 AI Agent API / MCP
 
 
 ## 社交媒体
