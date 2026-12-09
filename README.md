@@ -414,6 +414,7 @@
 - [traderjoexyz](https://traderjoexyz.com/) - Avalanche链最大交易所
 - [Osmosis](https://osmosis.zone/) - IBC原生链之间AMM，连接ERC20
 - [Raydium](https://raydium.io/swap/) - Solana链去中心化交易所
+- [Limitless](https://limitless.buzz/) - Solana 与 Robinhood Chain 代币发射平台，支持一键发币、联合曲线交易及自动迁移至 Meteora DAMM v2
 - [Xswap](https://www.transit.finance) - 跨链交易平台
 - [PancakeSwap薄饼](https://pancakeswap.finance) - BSC链DEX
 - [Sushi](https://sushi.com) - Sushi去中心化交易所
