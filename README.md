@@ -435,6 +435,7 @@
 - [Dex.Guru](https://dex.guru) - DEX行情K线与交易平台
 
 ### 跨链工具
+- [VeerSwap](https://veerswap.com/)：免连接钱包、免注册的非托管跨链闪兑工具，支持 70+ 公链与 300+ 资产（[网络防错指南](https://veerswap.com/guides/wrong-network)）。
 - [Base多链跨链桥](https://app.squidrouter.com/) - Base多链跨链桥
 - [Base跨链桥](https://bridge.base.org/deposit) - Base官方跨链桥
 - [Owlto](https://owlto.finance/rewards/?ref=0xD0E947438A3EE3807604D20F7078185BF5d06fA5) - Linea跨链桥
