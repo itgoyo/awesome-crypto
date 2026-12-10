@@ -570,6 +570,7 @@
 - [Croco Finance](https://croco.finance) - 无常损失计算器
 - [Honeypot Detector for BSC](https://www.honeypot.is) - BSC土狗检测工具
 - [TrueHold Calculators](https://www.truehold.xyz/calculators) - 无常损失、交易收益与平均成本、投资组合再平衡计算器，免注册
+- [Buidl Now](https://buidlnow.com) - 浏览器端开发者工具集，包含交易解码、ABI 编解码、ENS 解析、Gas 估算、签名验证、EIP-712 哈希和 CREATE2 地址预测，免注册，开源
 
 ### 巨鲸追踪
 - [Prysm](https://www.prysm.xyz/) - 钱包地址盈利和操作监控
