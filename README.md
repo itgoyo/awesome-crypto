@@ -34,6 +34,10 @@
 
 一个由 AI 驱动的链上合约交易平台，聚合多个永续 DEX 的数据与执行，提供“鲸鱼追踪＋一键跟单”功能。
 
+- [@DexTrading](https://dextrading.com/top-traders)
+
+按真实已实现利润为 Solana、BNB Chain、Base 和以太坊的链上交易者排名，可追踪聪明钱钱包并一键跟单。
+
 ## AI交易系统
 
 - [@nof1-tracker](https://github.com/terryso/nof1-tracker)
