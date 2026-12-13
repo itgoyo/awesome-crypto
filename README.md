@@ -48,6 +48,10 @@
 
 这个开源项目是一个“使用 AI 代理模型在纳斯达克‑100 市场进行真实或模拟交易，并对比不同模型表现”的量化交易平台。
 
+- [Holosol & FTL](https://holosol.xyz)
+
+面向 AI Agent 的零 API Key 多链 SuperRPC（Solana + 13 条 EVM 链）与 Solana DeFi 组合执行引擎（[ftl.holosol.xyz](https://ftl.holosol.xyz)，73 个实时 x402 端点），支持通过 x402 USDC 微支付按次结算，并提供 MCP 与多框架开源适配器（[staccDOTsol/holosol-adapters](https://github.com/staccDOTsol/holosol-adapters)）。
+
 ## 交易所
 | [<img src="./logo/bian.png" width="90" height="90" ><br>币安](https://accounts.binance.com/zh-CN/register?ref=FANXIAN) | [<img src="./logo/okex.png" width="90" height="90" ><br>欧意OKX](https://www.okx.com/zh-hans/join/50253981) |  [<img src="./logo/bitget.png" width="90" height="90" ><br>bitget](https://www.bitget.com/zh-CN/referral/register?clacCode=QR4A7MPY) |[<img src="./logo/bybit.png" width="90" height="90" ><br>ByBit](https://www.bybit.com/invite?ref=4VLKDMW) | [<img src="./logo/huobi.png" width="90" height="90" ><br>火币](https://www.htx.com.am/invite/zh-cn/1f?invite_code=xpi6a223) |
 |:---:|:---:|:---:|:---:|:---:|
