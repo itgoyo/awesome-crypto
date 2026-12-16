@@ -593,6 +593,7 @@
 - [Miningpoolstats](https://miningpoolstats.stream/) - POW币算力矿池统计
 - [2miners](https://2miners.com/zh) - 各币即时算力列表
 - [Token.unlocks](https://token.unlocks.app/) - 代币解锁日历
+- [CryptoMarkets](https://cryptomarkets.cc/zh/) - 交易所上币与下架公告追踪，提供免费 API 和 MCP 服务
 
 ### 混币工具
 - [zk.money](https://zk.money/) - 以太坊隐私转账
