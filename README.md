@@ -33,6 +33,7 @@
 - [@hyperbot.network](https://hyperbot.network?ic=0xf6E03ed6740fBCF3255F07FD1758824D1eA32a15)
 
 一个由 AI 驱动的链上合约交易平台，聚合多个永续 DEX 的数据与执行，提供“鲸鱼追踪＋一键跟单”功能。
+- [PerpTool](https://perptool.com/zh-cn) - 无广告免登录加密货币永续合约与美股代币工具站：含 [Hyperliquid 巨鲸与聪明钱雷达](https://perptool.com/zh-cn/tools/hyperliquid-whales)、OKX/币安/Hyperliquid 手续费对比、做空美股反向 ETF 磨损计算器与期权最大痛点。
 
 ## AI交易系统
 
