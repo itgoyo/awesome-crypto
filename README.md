@@ -570,6 +570,7 @@
 - [Croco Finance](https://croco.finance) - 无常损失计算器
 - [Honeypot Detector for BSC](https://www.honeypot.is) - BSC土狗检测工具
 - [TrueHold Calculators](https://www.truehold.xyz/calculators) - 无常损失、交易收益与平均成本、投资组合再平衡计算器，免注册
+- [StaRK Crypto Quant Calculators](https://github.com/StaRKCrypto/crypto-quant-calculators) - 开源（MIT）零依赖 JavaScript 与 Python 加密货币量化计算库：永续合约强平价与仓位计算、资金费率成本与年化、杠杆盈亏与手续费盈亏平衡、Polymarket Kelly 下注、无常损失等，配套免费网页计算器 [tools.stark-bot.com](https://tools.stark-bot.com)，免注册
 
 ### 巨鲸追踪
 - [Prysm](https://www.prysm.xyz/) - 钱包地址盈利和操作监控
