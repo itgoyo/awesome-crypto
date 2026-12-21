@@ -166,6 +166,7 @@
 - [Ethereum: A Next-Generation Smart Contract and Decentralized Application Platform](https://github.com/ethereum/wiki/wiki/White-Paper) - 以太坊白皮书：下一代智能合约和去中心化应用平台
 - [IPFS - Content Addressed, Versioned, P2P File System](https://ipfs.io/ipfs/QmR7GSQM93Cx5eAg6a6yRzNde1FQv7uL6X1o4k7zrJa3LX/ipfs.draft3.pdf) - IPFS - 内容寻址，版本化，P2P文件系统
 - [Hedera: A Governing Council & Public Hashgraph Network](https://www.hedera.com/whitepaper/)
+- [Nano (XNO) Living Whitepaper](https://docs.nano.org/living-whitepaper/) - Nano 白皮书：区块点阵（block lattice）结构与开放代表投票（ORV）共识，无手续费、约 1 秒确认
 - [Chainlink 2.0白皮书](https://chain.link/whitepaper) [失效备份](https://github.com/fltenwall/web3-awesome/blob/main/%E8%A1%8C%E4%B8%9A%E6%8A%A5%E5%91%8A-Industrial%20Report/whitepaper-v2.pdf)
 - [白皮书数据库](https://whitepaperdatabase.com/category/whitepapers/) 【推荐】
 
