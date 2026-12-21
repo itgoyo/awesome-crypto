@@ -570,6 +570,7 @@
 - [Croco Finance](https://croco.finance) - 无常损失计算器
 - [Honeypot Detector for BSC](https://www.honeypot.is) - BSC土狗检测工具
 - [TrueHold Calculators](https://www.truehold.xyz/calculators) - 无常损失、交易收益与平均成本、投资组合再平衡计算器，免注册
+- [CoinTrackr](https://cointrackr.com) - 免费加密货币投资组合追踪工具，无广告、免注册即可使用，支持币安只读 API 与 MetaMask 公开地址（Ethereum、BNB Chain、Polygon、Arbitrum、Optimism、Base），[连接器开源](https://github.com/Cointrackr/cointrackr-connectors)
 
 ### 巨鲸追踪
 - [Prysm](https://www.prysm.xyz/) - 钱包地址盈利和操作监控
