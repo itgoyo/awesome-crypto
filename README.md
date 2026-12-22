@@ -336,6 +336,7 @@
 - [链门户](http://www.lianmenhu.com/) - 专注区块链产业的新闻门户网站  
 - [鸵鸟区块链 - 数字经济技术及资讯平台](https://www.tuoniaox.com/) - 数字经济领域的技术与资讯平台，聚焦区块链发展  
 - [PANews - 区块链新闻资讯](https://www.panewslab.com/zh/index.html) - 专业区块链新闻资讯服务平台  
+- [Mooncatcher Wire](https://www.mooncatcherwire.com) - Free live crypto news wire ranking top stories by market impact, with search, a daily AI digest and a free MCP server for AI agents
 - [优源码-区块链](https://netfreeman.com/) - 开源区块链项目及代码资源分享平台  
 - [链圈子](https://www.wwsww.cn/) - 区块链行业社交与资讯综合平台  
 - [Aperiodic](https://aperiodic.io/) - 永续合约市场微观结构、流动性和订单流指标，以及原始成交和报价数据（Binance、OKX、Hyperliquid 等交易所），parquet 格式，预览数据免注册，完整数据收费
