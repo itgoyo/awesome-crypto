@@ -832,6 +832,7 @@
 - [Depay虚拟Card](https://depay.depay.one/web-app/register-h5?invitCode=354604&lang=zh-cn) - 可充值消费USDT的虚拟卡
 - [OneKey Card](https://card.onekey.so/?i=EZAMM3) - OneKey虚拟VISA卡，可充值消费USDT
 - [Bybit Card](https://www.bybit.com/zh-MY/cards/) - Bybit虚拟卡，可充值消费USDT，推荐消费返现
+- [Pink Card（PinkWallet 旗下）](https://pinkcard.cc/?s=dir&c=gh-awesome-crypto) - 加拿大持牌机构（FINTRAC MSB）发行的美元预付虚拟卡，支持支付宝及链上稳定币付款，用于 ChatGPT、Claude、Cursor 等海外 AI 订阅
 
 
 ## 社交媒体
