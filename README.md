@@ -570,6 +570,7 @@
 - [Croco Finance](https://croco.finance) - 无常损失计算器
 - [Honeypot Detector for BSC](https://www.honeypot.is) - BSC土狗检测工具
 - [TrueHold Calculators](https://www.truehold.xyz/calculators) - 无常损失、交易收益与平均成本、投资组合再平衡计算器，免注册
+- [PolyHypeLedger](https://polyhype-ledger.hype-support.workers.dev) - 2026 Polymarket 与 Hyperliquid 税务 CSV 规范化工具，支持 Data API v2（`SPLIT`/`MERGE`/`REDEEM` 及 `$0` 过期亏损仓位）与 Hyperliquid 非抵消双列资金费率汇总（适配 Koinly/CoinTracker/Awaken Tax），免注册免费预览并附 [MIT 离线 CLI](https://github.com/jimmyhype/polyhype-tax-checker)
 
 ### 巨鲸追踪
 - [Prysm](https://www.prysm.xyz/) - 钱包地址盈利和操作监控
