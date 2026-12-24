@@ -570,6 +570,7 @@
 - [Croco Finance](https://croco.finance) - 无常损失计算器
 - [Honeypot Detector for BSC](https://www.honeypot.is) - BSC土狗检测工具
 - [TrueHold Calculators](https://www.truehold.xyz/calculators) - 无常损失、交易收益与平均成本、投资组合再平衡计算器，免注册
+- [Crypto DCA Calculator](https://cryptodcacalc.com/) - 定投（DCA）回测计算器：按真实历史价格计算 BTC、ETH、SOL 等 29 种币的定投收益，含历史价格与盈亏计算器，免注册
 
 ### 巨鲸追踪
 - [Prysm](https://www.prysm.xyz/) - 钱包地址盈利和操作监控
