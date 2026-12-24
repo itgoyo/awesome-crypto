@@ -645,6 +645,7 @@
 - [TVCbot](https://www.tvcbot.com/aff.php?aff=285) - 简单易用的量化机器人平台
 - [3commas](https://3commas.io/?c=tc1330119) - 量化交易平台，支持Tradeview和币安
 - [FMZ](https://www.fmz.com/sign-up/9991166) - 量化策略开发与交流社区
+- [Nyria](https://nyria.io) - 将 TradingView、Discord、Telegram 和 AI 代理(MCP)的交易提醒自动执行到自己的券商或交易所账户，支持免费模拟交易
 
 ## NFT
 
