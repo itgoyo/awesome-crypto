@@ -645,6 +645,7 @@
 - [TVCbot](https://www.tvcbot.com/aff.php?aff=285) - 简单易用的量化机器人平台
 - [3commas](https://3commas.io/?c=tc1330119) - 量化交易平台，支持Tradeview和币安
 - [FMZ](https://www.fmz.com/sign-up/9991166) - 量化策略开发与交流社区
+- [OpenGrid](https://opengrid.us) - Solana 非托管网格交易平台，通过 Jupiter 路由。提供免费的 Solana 模拟交易，私钥保留在用户自己的 AWS Policy Signer 中。
 
 ## NFT
 
