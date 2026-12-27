@@ -570,6 +570,7 @@
 - [Croco Finance](https://croco.finance) - 无常损失计算器
 - [Honeypot Detector for BSC](https://www.honeypot.is) - BSC土狗检测工具
 - [TrueHold Calculators](https://www.truehold.xyz/calculators) - 无常损失、交易收益与平均成本、投资组合再平衡计算器，免注册
+- [Cross-Chain Swap Widget](https://github.com/adityawirawan002/cross-chain-swap-widget) - 零依赖非托管跨链兑换与桥接 Web Component 组件及 CLI（支持 59 条链、10 条流动性通道与 Polymarket Polygon USDC.e 预设通道，免 API Key、免 KYC）
 
 ### 巨鲸追踪
 - [Prysm](https://www.prysm.xyz/) - 钱包地址盈利和操作监控
