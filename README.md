@@ -708,6 +708,7 @@
 - [OKX Wallet](https://www.okx.com/web3) - OKX 推出的多链钱包，支持 Web3、NFT 与去中心化交易。  
 - [SafePal](https://www.safepal.io/) - 币安投资的钱包品牌，支持软件与硬件结合的多链管理方案。  
 - [Atomic Wallet](https://atomicwallet.io/) - 支持300多种加密货币的桌面和移动端钱包，提供原子交换和Staking功能。
+- [Fluid](https://fluidwallet.dpdns.org/) - 开源、非托管、仅助记词的多链钱包，支持跨链兑换与闪电网络，采用法律上最小化的 KYC。
 
 ### 硬件钱包
 
