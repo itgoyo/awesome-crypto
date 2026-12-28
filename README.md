@@ -507,6 +507,7 @@
 - [CoinMarketBook](https://coinmarketbook.cc) - 市场深度检查
 - [CoinMarketCap](https://coinmarketcap.com) - 大量项目详细信息查询，知名网站
 - [LPSignal](https://lpsignal.app) - 集中流动性LP池按净APR（手续费减无常损失）排名，按价格区间回测，附开仓信号与公开战绩
+- [R7Lab](https://github.com/R7lab/r7lab-mcp-actors) - 开源免Key远程MCP与x402 v2数据接口，提供韩国泡菜溢价/合约资金费率、DeFi收益、DEX热门池、代币安全检测、多链钱包审计及预测市场价差
 
 ### 链上数据
 - [Rdata](https://rdata.app) - 免费链上数据查询
