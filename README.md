@@ -462,6 +462,7 @@
 - [Transferto](https://transferto.xyz/) - 高级桥接和DEX聚合，支持9个桥和12个链
 - [Hashflow](https://www.hashflow.com/) - 链上做市商DEX协议，无缝跨链交易平台
 - [O3 Swap](https://o3swap.com/swap) - 跨链交易聚合器
+- [StarGate](https://stargate.zone) - 不同网络之间兑换 USDT、ETH、BTC、BCH、GRAM，也可用 Telegram Stars 兑换加密货币；付款前显示准确到账金额（托管式服务）
 
 ### 衍生品交易
 - [Deribit](https://www.deribit.com/) - 加密衍生品期权和永续合约交易平台
