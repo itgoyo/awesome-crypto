@@ -577,6 +577,7 @@
 - [Datemish](https://datamish.com/) - 巨鲸地址监控
 - [dune](https://dune.com/0xBi/0xBi) - 巨鲸地址持仓情况跟踪
 - [Deep Blue Alpha](https://deepbluealpha.io/) - 免费实时以太坊巨鲸钱包追踪平台，监控20,000+巨鲸钱包，提供DEX交易买卖分类、净流量分析、信念评分和实时排行榜。无需注册。
+- [HyperWhale](https://hyperwhale.xyz/check) - 免费免注册的 Hyperliquid L1 巨鲸钱包体检与反做市商追踪工具，前端直连公开 `/info` API 做 `oid` 去重与多币种对冲识别，区分真实方向性仓位与高频做市刷量，并提供实时 Telegram 提醒。
 
 ### 地址监控
 - [GEMIT](https://www.v2.tools.gemit.app/) - 钱包监视和聪明钱监视
