@@ -479,7 +479,7 @@
 - [TVCbot](https://www.tvcbot.com/aff.php?aff=285) - 简单易用的量化机器人平台
 - [3commas](https://3commas.io/?c=tc1330119) - 量化交易平台，支持Tradeview和币安
 - [FMZ](https://www.fmz.com/sign-up/9991166) - 量化策略开发与交流社区
-
+- [MarsEdge](https://marsedge.vip/spread/) - 实时永续合约跨交易所价差与资金费率套利看板（覆盖 15 家 CEX 与链上 Perp DEX 1 秒盘口、7×24 美股与黄金永续、免 Key MCP/OpenAPI 与非托管自托管套利 Bot）
 
 ## 数据工具
 ### 综合查询
