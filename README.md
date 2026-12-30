@@ -343,6 +343,7 @@
 - [Misttrack](https://misttrack.io/aml_risks/) - 余弦大佬推出的在线查黑U工具，如果不信任对方，可以先用这个网站查询对方钱包地址
 - [智能合约审计流程](https://updraft.cyfrin.io) - 合约审计全流程、工具、方法、报告、最佳实践
 - [VaultVision](https://vaultvision.tech/vaults/scanner) - 免费只读的 Hyperliquid 金库扫描器，对比 TVL、风险、回撤、存款状态和入场质量；用于研究和手动跟踪，不自动执行交易
+- [CryptoKeyhole](https://cryptokeyhole.com/) - 比特币、以太坊等币种的链上数据与行情图表，链上指标由自有全节点计算；核心图表免费（日线、完整历史，无需注册），小时级数据和更多图表收费；界面为英文
 
 
 
