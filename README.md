@@ -479,6 +479,7 @@
 - [TVCbot](https://www.tvcbot.com/aff.php?aff=285) - 简单易用的量化机器人平台
 - [3commas](https://3commas.io/?c=tc1330119) - 量化交易平台，支持Tradeview和币安
 - [FMZ](https://www.fmz.com/sign-up/9991166) - 量化策略开发与交流社区
+- [funding-rate-arb-scanner](https://github.com/Auren1c/funding-rate-arb-scanner) - 零依赖 Python CLI，扫描 Hyperliquid、dYdX v4、Binance、Bybit、Gate.io 五大交易所永续合约资金费率套利（统一折算 1h 净收益率），配套实时看板 [diaphano.us/funding](https://diaphano.us/funding/)
 
 
 ## 数据工具
