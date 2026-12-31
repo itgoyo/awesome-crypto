@@ -463,6 +463,7 @@
 - [Transferto](https://transferto.xyz/) - 高级桥接和DEX聚合，支持9个桥和12个链
 - [Hashflow](https://www.hashflow.com/) - 链上做市商DEX协议，无缝跨链交易平台
 - [O3 Swap](https://o3swap.com/swap) - 跨链交易聚合器
+- [Silent.Exchange](https://silent.exchange/?s=l-itgoyo) - 免注册的加密货币兑换服务：1,100+币种和网络（具体列表随市场可用性变化），可跨链兑换，例如USDT在不同网络之间互换
 
 ### 衍生品交易
 - [Deribit](https://www.deribit.com/) - 加密衍生品期权和永续合约交易平台
