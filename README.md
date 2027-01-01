@@ -571,6 +571,7 @@
 - [Croco Finance](https://croco.finance) - 无常损失计算器
 - [Honeypot Detector for BSC](https://www.honeypot.is) - BSC土狗检测工具
 - [TrueHold Calculators](https://www.truehold.xyz/calculators) - 无常损失、交易收益与平均成本、投资组合再平衡计算器，免注册
+- [一克比特·合约强平价计算器与插针回测](https://yikebit.com/tools/futures) - U 本位逐仓强平价计算，并用真实历史 K 线回测插针行情下的杠杆存活情况
 
 ### 巨鲸追踪
 - [Prysm](https://www.prysm.xyz/) - 钱包地址盈利和操作监控
