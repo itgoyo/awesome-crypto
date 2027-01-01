@@ -571,6 +571,7 @@
 - [Croco Finance](https://croco.finance) - 无常损失计算器
 - [Honeypot Detector for BSC](https://www.honeypot.is) - BSC土狗检测工具
 - [TrueHold Calculators](https://www.truehold.xyz/calculators) - 无常损失、交易收益与平均成本、投资组合再平衡计算器，免注册
+- [水獭账本 (Otter Ledger)](https://otter-books-app.apps.grok.bot) - 面向 Web3 自由职业者的多链 USDC/USDT 开票对账工具，支持 Base、以太坊、Arbitrum、Optimism、Polygon、Solana，账本存于本地浏览器（同步和汇率查询使用第三方 API），支持多种账单导出
 
 ### 巨鲸追踪
 - [Prysm](https://www.prysm.xyz/) - 钱包地址盈利和操作监控
